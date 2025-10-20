@@ -1,0 +1,528 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+:root{
+    --cinza:#d6d6d6;
+    --preto-escuro:#202020;
+    --preto-claro:#333533;
+    --amarelo-escuro:#ffd100;
+    --branco:#FFFFFF;
+    --font-texto: "Monomaniac One", sans-serif;
+    --font-titulo:"Anton SC", sans-serif;
+    --detalhes: "Inter", sans-serif;
+}
+header {
+    display: flex;
+  justify-content: space-between;
+    grid-template-columns: 1fr 3fr; /* logo de um lado, menu do outro */
+    align-items: center;
+    background-color:var(--preto-escuro);
+    padding: 2px 30px;
+    width: 100%;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-around; /* espalha os itens na horizontal */
+    list-style: none; /* tira as bolinhas */
+   align-items: center;
+   height: 100%;
+   gap: 90px;
+   font-family: var(--font-titulo);
+   font-size: 32px;
+    
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+   font-size: 24px;
+}
+
+.menu a:hover {
+    color: #ffd100; /* amarelo ao passar o mouse */
+}
+.botao-cotacao {
+    background-color: #ffd100; /* amarelo */
+    color: black;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 28px;
+
+}
+
+.botao-cotacao:hover {
+    background-color: white; /* muda ao passar o mouse */
+}
+
+
+
+
+#inicio {
+    background-color:var(--amarelo-escuro); /* cor de fundo (pode mudar) */
+    text-align: center;
+    position: relative;
+    min-height: 60vh;
+   width: 100%;
+    
+}
+
+/* título principal */
+#inicio h2 {
+    font-size: 128px;
+    margin-bottom: 10px;
+    font-family: "Anton SC", sans-serif;
+}
+
+/* subtítulo */
+#inicio h3 {
+    font-size: 120px;
+    margin-bottom: 20px;
+    font-family: var(--font-titulo);
+
+}
+
+
+/* carros principais */
+.carros-principais img {
+  width: 90%;
+    font-size: 400px;
+     
+}
+.seta{
+  position: absolute;
+  top: 20%;
+  left: 55%;
+  width: 100px;
+ margin-bottom: 30px;
+}
+
+
+#destaques {
+   width: 100%;
+  background-color: var(--preto-escuro);
+  color: white;
+  text-align: center;
+  padding: 60px 40px;
+  font-family: var(--font-titulo);
+}
+
+/* Título */
+.titulo {
+ color: white;
+  letter-spacing: 1px;
+  margin-right: 950px;
+  font-size: 34px;
+  display: inline-block;
+  border-bottom: 4px solid #ffd100;
+  padding-bottom: 8px;
+  margin-bottom: 60px;
+  text-align: left;
+ 
+}
+
+/* Container dos carros */
+.carros {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+/* Espaçamento entre os cards (sem gap) */
+.carros .item + .item {
+  margin-left: 60px;
+}
+
+/* Card do carro */
+.item {
+  background-color: #fff;
+  width: 340px;
+  border-radius: 10px;
+  padding-bottom: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  color: #000;
+  position: relative;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+}
+
+.item h3 {
+  margin-top: 14px;
+  font-size: 24px;
+  font-family: var(--font-titulo);
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  color: var(--preto-escuro);
+}
+
+.item p {
+  margin: 3px 0 6px;
+  font-size: 50px;
+  font-weight: 400;
+  font-family: var(--font-titulo);
+  text-align: left;
+}
+
+.detalhes  {
+  color:var(--preto-escuro);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 8px 28px;
+  display: inline-block;
+  font-family: var(--detalhes);
+  font-size: 20px;
+}
+
+/* Botão final */
+.ver-catalogo {
+  text-align: center;
+}
+
+.ver-catalogo a {
+  background-color: #ffd100;
+  color:var(--preto-escuro);
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 12px 32px;
+  border-radius: 20px;
+  font-family: var(--font-titulo);
+  font-size: 32px;
+}
+
+.ver-catalogo a:hover {
+  background-color:var(--amarelo-escuro)
+}
+.bt-detalhes{
+    background-color: #ffd100;
+    padding: 6px 16px;
+    width: 250px;
+
+}
+.marcas {
+  background-color: var(--preto-escuro); /* fundo preto da seção */
+  padding: 50px 0;
+  text-align: center;
+  width: 100%;
+}
+
+.marcas h2 {
+  color: #fff;
+  font-size: 40px;
+  font-weight: 400;
+  text-align: left;
+  margin-left: 70px;
+  margin-bottom: 10px;
+  position: relative;
+  font-family: var(--font-titulo);
+}
+
+/* Linha amarela abaixo do título */
+.marcas h2::before {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 70px;
+  height: 4px;
+  background-color: #ffd100;
+}
+
+/* Container cinza claro com logos */
+.marcas-container {
+  background-color: #e5e5e5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0 auto;
+  max-width: 900px;
+  padding: 20px 0;
+  position: relative;
+}
+
+/* Logos */
+.marcas-container img {
+  width: 100px;
+  border-radius: 50%;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.marcas-container img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Setas laterais */
+.btn-direita {
+  background-color: #ffd100;
+  color: #000;
+  font-size: 25px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-direita:hover {
+  background-color: #ffcc00;
+}
+
+.btn-esquerda {
+  left: -20px;
+   background-color: #ffd100;
+  color: #000;
+  font-size: 25px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-direita {
+  right: -20px;
+}
+
+/* Nome da marca abaixo da logo */
+.marcas-container p {
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+section.servicos {
+  width: 100%; /* agora o fundo ocupa toda a tela */
+  background-color: var(--preto-escuro);
+  padding: 60px 0;
+}
+
+section.servicos h2 {
+  color: white;
+  letter-spacing: 1px;
+  margin-left: 130px;
+  font-size: 50px;
+  display: inline-block;
+  border-bottom: 4px solid #ffd100;
+  padding-bottom: 8px;
+  margin-bottom: 60px;
+  text-align: left;
+  font-family: var(--font-titulo);
+  font-weight: 400;
+ 
+}
+
+/* cards */
+.servicos-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card-servico {
+  background-color: var(--preto-claro);
+  width: 280px;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+  color: var(--branco);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card-servico:hover {
+  background-color: var(--preto-claro);
+  transform: translateY(-5px);
+}
+
+/* título do card */
+.card-servico h3 {
+  font-size: 20px;
+  font-weight: 300;
+  margin-bottom: 10px;
+  color: var(--branco);
+  text-transform: uppercase;
+  font-family: var(--font-titulo);
+}
+
+/* texto */
+.card-servico p {
+  font-size: 20px;
+  color: var(--branco);
+  line-height: 1.5;
+   font-family: var(--font-texto);
+}
+.img-c{
+  justify-content: center;
+}
+
+
+.historia {
+ width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffd100;
+  padding: 5px 30px;
+  height: 470px;
+
+}
+
+.historia {
+  width: 100%;
+  background-color: var(--amarelo-escuro);
+  padding: 60px 0;
+}
+
+.historia .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.historia .texto {
+  max-width: 60%;
+  font-family: var(--font-texto);
+}
+
+.historia h2 {
+  font-size: 50px;
+  font-weight: 700;
+  color: var(--preto-escuro);
+  margin-bottom: 15px;
+  font-family: var(--font-titulo);
+}
+
+.historia p {
+  color: var(--preto-escuro);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.historia .botao {
+  display: inline-block;
+  background-color: var(--preto-escuro);
+  color: var(--amarelo-escuro);
+  padding: 10px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  font-family: var(--font-titulo);
+}
+
+.historia .botao:hover {
+  background-color: var(--preto-claro);
+}
+
+.historia .imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+
+
+.rodape {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 40px 80px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.rodape-conteudo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rodape .info h3 {
+  color: #ffd100;
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-family: var(--font-titulo);
+  font-weight: 400;
+}
+
+.rodape .info p {
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+  font-family: var(--font-titulo);
+}
+
+.redes {
+  margin: 20px 0;
+}
+
+.redes a img {
+  width: 35px;
+  margin-right: 10px;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.redes a img:hover {
+  transform: scale(1.1);
+}
+
+.logo {
+  width: 150px;
+  margin-top: 10px;
+}
+
+.carro img {
+  width: 500px;
+}
+.container {
+  max-width: 1200px; /* limita a largura do conteúdo */
+  margin: 0 auto;    /* centraliza */
+  padding: 0 20px;
+}
+.nossa-historia{
+  background-color: #ffd100;
+  font-family: var();
+}
+.paragrafo-historia{
+  font-family: var(--font-texto);
+  font-size: 22px;
+  height: auto;
+  
+}
+.titulo-2{
+  font-family: var(--font-titulo);
+}
+.conto{
+  font-family: var(--font-texto);
+}
+.img-sobre{
+height: auto;
+}
